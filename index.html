@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Circle Geometry Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>圆的几何大师</h1>
+            <p>学习面积、周长、扇形和弧长</p>
+        </header>
+
+        <div class="game-area">
+            <div class="hud">
+                <div class="score">得分: <span id="score-val">0</span></div>
+                <div class="mode">模式: <span id="mode-val">加载中...</span></div>
+            </div>
+
+            <div class="question-box">
+                <h2 id="question-text">加载问题...</h2>
+                <p id="instruction-text">加载说明...</p>
+            </div>
+
+            <div class="canvas-container">
+                <canvas id="gameCanvas" width="800" height="500"></canvas>
+                <div id="ruler-overlay"></div>
+            </div>
+
+            <div class="controls">
+                <button id="check-btn" class="btn primary">检查答案</button>
+                <button id="next-btn" class="btn secondary" disabled>下一题</button>
+            </div>
+            
+            <div id="feedback" class="feedback hidden"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
